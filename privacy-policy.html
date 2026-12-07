@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mathioneer Privacy Policy (Draft)</title>
+  <style>
+    body { font-family: Georgia, "Times New Roman", serif; margin: 0; background: #f7f4ef; color: #1c1a17; }
+    main { max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; line-height: 1.55; }
+    h1, h2, h3 { font-family: system-ui, sans-serif; line-height: 1.25; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.2rem; margin-top: 1.75rem; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.95rem; }
+    th, td { border: 1px solid #d7d0c4; padding: 0.45rem 0.6rem; text-align: left; vertical-align: top; }
+    th { background: #efe8db; }
+    .banner { background: #fff3cd; border: 1px solid #e6d28a; padding: 0.75rem 1rem; margin-bottom: 1.25rem; }
+    .meta { color: #5a5348; font-size: 0.95rem; }
+    a { color: #0b5fff; }
+    code { font-family: ui-monospace, Consolas, monospace; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="banner"><strong>Published for store/in-app linking (ISK-62 / DOC-1). No certification claims.</strong> This page does <em>not</em> claim COPPA, GDPR, or other certification.</p>
+    <h1>Mathioneer Privacy Policy</h1>
+    <p class="meta">Last updated: 2026-12-07<br />
+      Publisher: <strong>ISKRA Praxis</strong><br />
+      Privacy contact: <strong>oacarlar91@gmail.com</strong><br />
+      App: Mathioneer (<code>com.convergesto0.mathioneer</code>)<br />
+      Related: <a href="./terms-of-service.html">Terms of Service</a>
+    </p>
+
+    <h2>1. Who this policy is for</h2>
+    <p>Mathioneer is a math learning game intended for <strong>children and families</strong>. A parent or guardian should help set up accounts, purchases, and privacy choices. Store listing audience (Kids / Designed for Families / mixed) is a separate publisher decision and must match this policy when published.</p>
+
+    <h2>2. Information we collect</h2>
+    <h3>2.1 Guest play (no sign-in)</h3>
+    <p>On the device we may store game progress and preferences locally (for example language, mute, stars/gems progress, selected character/background). Guest play does not require an email.</p>
+
+    <h3>2.2 Linked account (Google or Apple)</h3>
+    <p>When you sign in with Google or Apple through our auth provider (Supabase Auth):</p>
+    <ul>
+      <li>We receive an account identifier and profile fields the identity provider shares for that sign-in (typically a verified email for recovery and purchase restore).</li>
+      <li>You choose a <strong>nickname</strong>. The nickname can appear on the <strong>public leaderboard</strong>. Email and real name are not shown as the leaderboard display name.</li>
+      <li>We may sync game progress and related profile data to our cloud database so progress can restore across devices.</li>
+    </ul>
+
+    <h3>2.3 Purchases (IAP)</h3>
+    <p>Premium and other paid items are sold through the Apple App Store and Google Play. We use RevenueCat to validate entitlements (for example ad-free Premium). Stores and RevenueCat process payment data under their own policies; Mathioneer does not store full payment card numbers.</p>
+
+    <h3>2.4 Ads</h3>
+    <p>Free players may see ads served by Google AdMob (interstitial and rewarded interstitial). Shipping request defaults treat traffic as child-directed / under-age-of-consent, cap ad content rating at <strong>G</strong>, and request <strong>non-personalized ads</strong>. Ad SDKs may still process device or advertising identifiers as described in Google’s policies. Premium players with an active ad-free entitlement do not see these ads.</p>
+
+    <h3>2.5 What we do not intentionally collect</h3>
+    <p>We do not ask children for a full legal name, home address, or phone number inside Mathioneer. We do not operate a first-party crash/analytics product in the shipping app as of this draft date (if that changes, this policy must be updated before release claims).</p>
+
+    <h2>3. How we use information</h2>
+    <ul>
+      <li>Provide gameplay, progress sync, leaderboards, and achievements</li>
+      <li>Restore purchases and Premium entitlements</li>
+      <li>Show ads to free players (subject to the kids-safe defaults above)</li>
+      <li>Secure the service, prevent abuse, and comply with store or legal requests</li>
+      <li>Respond to account-deletion and support requests</li>
+    </ul>
+    <p>We do <strong>not</strong> sell personal information.</p>
+
+    <h2>4. Public nickname and leaderboard</h2>
+    <p>Nicknames on the leaderboard are <strong>public</strong>. Do not put a real name, school name, address, or other sensitive details in a nickname. You can change nickname in Account settings when signed in.</p>
+
+    <h2>5. Sharing with service providers</h2>
+    <table>
+      <thead><tr><th>Provider / stack</th><th>Role</th></tr></thead>
+      <tbody>
+        <tr><td>Apple / Google sign-in</td><td>Account authentication</td></tr>
+        <tr><td>Supabase</td><td>Auth, cloud profile / progress, related backend functions</td></tr>
+        <tr><td>Apple App Store / Google Play</td><td>Payments and subscription management</td></tr>
+        <tr><td>RevenueCat</td><td>Purchase / entitlement validation</td></tr>
+        <tr><td>Google AdMob</td><td>Ads for free players</td></tr>
+      </tbody>
+    </table>
+
+    <h2>6. Children and parental controls</h2>
+    <ul>
+      <li>Prefer a parent-managed store account for purchases.</li>
+      <li>OS parental controls and purchase approvals may apply.</li>
+      <li>Ads use child-directed / non-personalized request defaults described above.</li>
+      <li>We do <strong>not</strong> claim the app is “COPPA certified” or similarly certified without separate legal review.</li>
+    </ul>
+
+    <h2>7. How to delete your account and data</h2>
+    <h3>In-app (intended path)</h3>
+    <ol>
+      <li>Open <strong>Settings → Account</strong>.</li>
+      <li>Sign in if needed.</li>
+      <li>Choose <strong>Delete account</strong> and confirm.</li>
+    </ol>
+    <p>This is meant to delete the linked cloud account and wipe local account-linked progress on that device. It is <strong>not</strong> the same as <strong>Reset progress</strong> (local gameplay reset only) or <strong>Sign out</strong> (keeps cloud and local data).</p>
+    <h3>If in-app deletion is unavailable</h3>
+    <p>Cloud deletion depends on our backend delete path being live. If the app reports that server deletion is unavailable, contact <strong>oacarlar91@gmail.com</strong> from the signed-in account email (or describe the nickname / platform) and request deletion.</p>
+    <h3>What deletion covers (product intent)</h3>
+    <ul>
+      <li>Auth user and linked cloud profile / progress rows we control</li>
+      <li>Public nickname / leaderboard projection for that account</li>
+      <li>Local account-linked profile data on the device after a successful delete</li>
+    </ul>
+    <p>Purchase records held by Apple, Google, or RevenueCat may be retained as required for fraud prevention, accounting, or store rules.</p>
+
+    <h2>8. Data retention</h2>
+    <p>We keep account and progress data while the account is active. After deletion (or a verified support deletion request), we remove or anonymize user-owned rows we control, subject to legal or store retention needs for transactions.</p>
+
+    <h2>9. Security</h2>
+    <p>We use industry-standard provider controls (HTTPS, authenticated APIs, store receipt validation). No method of transmission or storage is 100% secure.</p>
+
+    <h2>10. International processing</h2>
+    <p>Auth, cloud, ads, and purchase providers may process data in multiple countries.</p>
+
+    <h2>11. Changes</h2>
+    <p>We may update this policy as the product changes. Material changes should be reflected on the live HTTPS page and store listings.</p>
+
+    <h2>12. Contact</h2>
+    <p>Privacy questions and deletion follow-ups: <strong>oacarlar91@gmail.com</strong><br />
+      Publisher: <strong>ISKRA Praxis</strong></p>
+  </main>
+</body>
+</html>
